@@ -1,0 +1,1 @@
+YandexGPT is a powerful language model developed by Yandex for text generation and understanding tasks.

@@ -1,0 +1,1 @@
+FAISS (Facebook AI Similarity Search) is a library for efficient similarity search of dense vectors, making it ideal for RAG applications.
