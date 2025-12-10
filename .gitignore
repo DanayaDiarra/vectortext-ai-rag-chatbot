@@ -1,0 +1,5 @@
+apicreds.json
+config.json
+data/
+faiss_index/
+.ipynb_checkpoints/
