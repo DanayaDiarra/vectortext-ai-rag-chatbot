@@ -1,1 +1,0 @@
-VectorText.AI is an intelligent document processing platform that uses AI to analyze and extract insights from various document formats.

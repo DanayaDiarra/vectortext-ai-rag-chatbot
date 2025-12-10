@@ -1,1 +1,0 @@
-The platform supports multiple file formats including PDF, DOCX, TXT, and images with OCR capabilities.
