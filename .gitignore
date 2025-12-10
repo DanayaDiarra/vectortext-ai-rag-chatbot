@@ -3,3 +3,7 @@ config.json
 data/
 faiss_index/
 .ipynb_checkpoints/
+
+# Jupyter checkpoint files
+.ipynb_checkpoints/
+*checkpoint*
